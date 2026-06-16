@@ -1,0 +1,6 @@
+{
+  "name": "Performance",
+  "description": "High-performance health and fitness tracking application with multi-screen navigation and kinetic dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
